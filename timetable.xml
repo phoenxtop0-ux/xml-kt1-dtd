@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE timeTable SYSTEM "timetable.dtd">
+<timeTable>
+  <complexes>
+    <complex code="A101">
+      <name>Северный комплекс</name>
+      <address>Москва, улица Лесная, 12</address>
+    </complex>
+    <complex code="B202">
+      <name>Южный комплекс</name>
+      <address>Москва, улица Садовая, 8</address>
+    </complex>
+  </complexes>
+  <lessons>
+    <lesson no="1" complex="A101">
+      <date>2026-12-01</date>
+      <time>09:00</time>
+    </lesson>
+    <lesson no="2" complex="B202">
+      <date>2026-12-01</date>
+      <time>11:00</time>
+    </lesson>
+    <lesson no="3" complex="A101">
+      <date>2026-12-02</date>
+      <time>10:00</time>
+    </lesson>
+  </lessons>
+</timeTable>
